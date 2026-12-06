@@ -1,0 +1,8 @@
+services:
+  app:
+    image: nbr23/youtube-dl-server:1.4.0-yt-dlp
+    ports:
+      - "8080"
+    volumes:
+      - /youtube-dl
+    restart: unless-stopped
